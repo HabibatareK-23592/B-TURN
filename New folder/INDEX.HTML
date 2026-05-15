@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> B-TURN</title>
+    <style>
+        /* إعدادات الصفحة الأساسية */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow: hidden;
+        }
+
+        /* حاوية الخلفية */
+        .bg-container {
+            /* استبدل رابط الصورة برابط لوجو أو براند شركتك */
+            background-image: url('Gemini_Generated_Image_7uawpd7uawpd7uaw.png'); 
+            background-size: cover;
+            background-position: center;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        /* طبقة الغمامة (Overlay) */
+        .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.6); /* درجة سواد الغمامة (0.6) */
+            backdrop-filter: blur(4px); /* تأثير التغبيش أو الضباب */
+            z-index: 1;
+        }
+
+        /* تنسيق كلمة SOON */
+        .content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+        }
+
+        .soon-text {
+            color: white;
+            font-size: 5rem;
+            font-weight: bold;
+            letter-spacing: 10px;
+            text-transform: uppercase;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+            animation: fadeIn 2s ease-in-out infinite alternate;
+        }
+
+        /* حركة بسيطة عشان الصفحة تبان حية */
+        @keyframes fadeIn {
+            from { opacity: 0.7; transform: scale(0.98); }
+            to { opacity: 1; transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-container">
+        <!-- طبقة الغمامة -->
+        <div class="overlay"></div>
+
+        <!-- المحتوى -->
+        <div class="content">
+            <h1 class="soon-text">SOON</h1>
+        </div>
+    </div>
+
+</body>
+</html>
